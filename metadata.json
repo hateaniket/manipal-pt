@@ -1,0 +1,7 @@
+{
+  "name": "Manipal Police Tracker",
+  "description": "A community-driven app to notify people about police presence and activities in Manipal. Users can submit reports with their GPS location, helping others stay informed.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
